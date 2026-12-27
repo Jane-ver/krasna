@@ -1,0 +1,250 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бомбер оверсайз «Пересвет» — КРАСНА</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=Triodion&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header header--ivory">
+    <div class="header__inner">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="24" height="24" fill="none"><path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="currentColor" stroke-width="2.2"/><path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/></svg>
+        <span class="brand__name">КРАСНА</span>
+      </a>
+      <nav class="nav">
+        <a href="lookbook.html" class="nav__link">Лукбук</a>
+        <a href="catalog.html" class="nav__link is-active">Витрина</a>
+        <a href="bespoke.html" class="nav__link">По&nbsp;меркам</a>
+        <a href="about.html" class="nav__link">О&nbsp;бренде</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="cart-btn" id="openCartBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-btn__text">Корзина</span>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="catalog.html" class="mobile-menu__link">Витрина</a>
+      <a href="lookbook.html" class="mobile-menu__link">Лукбук</a>
+      <a href="bespoke.html" class="mobile-menu__link">Пошив по&nbsp;меркам</a>
+      <a href="about.html" class="mobile-menu__link">О&nbsp;бренде</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="pdp">
+      <div class="container">
+        <div class="in-crumbs in-crumbs--dark">
+          <a href="index.html">Главная</a> / <a href="catalog.html">Витрина</a> / <span id="pdpCrumb">Бомбер оверсайз «Пересвет»</span>
+        </div>
+
+        <div class="pdp__grid">
+          <div class="pdp__gal">
+            <div class="pdp__thumbs" id="pdpThumbs"></div>
+            <div class="pdp__main">
+              <img src="assets/img/prod-peresvet.jpg" alt="Бомбер оверсайз Пересвет" id="pdpMainImg" />
+            </div>
+          </div>
+
+          <div>
+            <div class="pd__kicker"><span id="pdpBadge" class="pd__tag">Хит</span><span>·</span><span id="pdpCat">Верхняя одежда</span></div>
+            <h1 class="h2" id="pdpTitle" style="font-size:clamp(36px,4vw,54px);">БОМБЕР ОВЕРСАЙЗ «ПЕРЕСВЕТ»</h1>
+            <div class="pdp__price" id="pdpPrice">34&nbsp;000&nbsp;₽</div>
+            <p class="pdp__desc" id="pdpDesc"></p>
+
+            <div class="pd__meta-grid">
+              <div class="pd__meta-item"><span>Ткань</span><strong id="pdpMat"></strong></div>
+              <div class="pd__meta-item"><span>Ручная работа</span><strong id="pdpHours"></strong></div>
+              <div class="pd__meta-item"><span>Наличие</span><strong id="pdpStock"></strong></div>
+            </div>
+
+            <div class="pd__sizes">
+              <div class="pd__sizes-head"><span>Выберите размер</span><span class="pd__size-hint">По&nbsp;меркам — 0&nbsp;₽ доплаты</span></div>
+              <div class="pd__size-list" id="pdpSizes"></div>
+            </div>
+
+            <div class="pdp__actions">
+              <button type="button" class="btn btn--crimson" id="pdpAddBtn">Добавить в&nbsp;корзину →</button>
+              <a href="bespoke.html" class="btn btn--obsidian">По&nbsp;меркам</a>
+            </div>
+
+            <div class="acc">
+              <div class="acc__item is-open">
+                <button type="button" class="acc__trigger" aria-expanded="true"><span>Значение узора и&nbsp;вышивка</span><span class="acc__icon">+</span></button>
+                <div class="acc__body" id="pdpSymbol">Ромб-репейник и&nbsp;северный крест XIX&nbsp;века, увеличенные в&nbsp;три раза — вышиваются вручную шёлковой нитью «киноварь».</div>
+              </div>
+              <div class="acc__item">
+                <button type="button" class="acc__trigger" aria-expanded="false"><span>Состав и&nbsp;уход за&nbsp;вещью</span><span class="acc__icon">+</span></button>
+                <div class="acc__body" id="pdpCare">Деликатная стирка при 30&nbsp;°C в&nbsp;мешке или химчистка. Ткань прошла энзимную стирку и&nbsp;не&nbsp;сядет.</div>
+              </div>
+              <div class="acc__item">
+                <button type="button" class="acc__trigger" aria-expanded="false"><span>Доставка и&nbsp;примерка в&nbsp;Москве</span><span class="acc__icon">+</span></button>
+                <div class="acc__body">Курьером по&nbsp;Москве в&nbsp;день заказа, СДЭК по&nbsp;России за&nbsp;2–5&nbsp;дней или примерка на&nbsp;Хлебозаводе №9.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Bleed Macro Craft Strip -->
+    <section class="in-hero" style="min-height:420px;padding:72px 0;">
+      <div class="in-hero__bg"><img src="assets/img/macro-embroidery.jpg" alt="Макро вышивки" style="opacity:0.5;" /></div>
+      <div class="in-hero__scrim"></div>
+      <div class="container in-hero__in">
+        <div>
+          <div class="in-crumbs" style="color:var(--crimson);">Деталь изделия</div>
+          <h2 class="h2 h2--white">РУЧНАЯ ВЫШИВКА<br/>БЕЗ ШТАМПОВКИ</h2>
+        </div>
+        <p class="in-hero__lead">Каждый крестик проложен вручную на&nbsp;сыром белорусском льне. Внутри — льняная бирка с&nbsp;номером экземпляра и&nbsp;именем мастерицы</p>
+      </div>
+    </section>
+
+    <section class="in-sec">
+      <div class="container">
+        <div class="catalog__top">
+          <h2 class="h2">С&nbsp;ЧЕМ НОСИТЬ</h2>
+          <a href="catalog.html" class="btn btn--crimson">Вся витрина →</a>
+        </div>
+        <div class="grid-18" id="pdpRelated"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div>
+          <span class="footer__lbl">КАТЕГОРИИ</span>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Верхняя одежда</a></li>
+            <li><a href="catalog.html">Платья и&nbsp;сарафаны</a></li>
+            <li><a href="catalog.html">Рубахи и&nbsp;корсеты</a></li>
+            <li><a href="catalog.html">Кокошники и&nbsp;аксессуары</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">МАСТЕРСКАЯ</span>
+          <ul class="footer__list">
+            <li>Москва, Хлебозавод №9, стр.&nbsp;16</li>
+            <li>Примерки по&nbsp;записи: вт–вс, 12:00–20:00</li>
+            <li>Доставка СДЭК и&nbsp;по&nbsp;всему миру</li>
+            <li>Возврат готовых вещей — 14&nbsp;дней</li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">СВЯЗЬ</span>
+          <ul class="footer__list">
+            <li><a href="mailto:hello@krasna-atelier.ru">hello@krasna-atelier.ru</a></li>
+            <li><a href="contacts.html">Telegram: @krasna_atelier</a></li>
+            <li><a href="contacts.html">Instagram: @krasna.code</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__wordmark-mask"><div class="footer__wordmark">КРАСНА</div></div>
+      <div class="footer__bottom">
+        <span>© 2026 КРАСНА · Мастерская современной русской одежды</span>
+        <a href="https://vertinskaya.pro/" target="_blank" rel="noopener noreferrer" class="footer__credit">Разработка сайта — vertinskaya.pro</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="drawer drawer--cart" id="cartDrawer" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title">КОРЗИНА</h2>
+      <button type="button" class="drawer__close drawer__close--inline" id="closeCartBtn" aria-label="Закрыть"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="cart__body" id="cartItems"></div>
+    <div class="cart__footer" id="cartFooter">
+      <div class="cart__summary"><span>Итого</span><strong id="cartTotal">0&nbsp;₽</strong></div>
+      <form class="cart__checkout" id="cartCheckoutForm">
+        <input type="text" id="cartContact" placeholder="Ваш Telegram или телефон" required />
+        <button type="submit" class="btn btn--crimson btn--full">Оформить заказ</button>
+      </form>
+      <div class="form-feedback" id="cartFeedback"></div>
+    </div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <script src="shared.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const { PRODUCTS, CATEGORY_LABELS, fmtPrice, addToCart, initCommonUI } = window.KRASNA;
+      initCommonUI();
+      const id = new URLSearchParams(window.location.search).get('id') || 'bomber-peresvet';
+      const p = PRODUCTS.find((x) => x.id === id) || PRODUCTS[0];
+
+      document.title = `${p.title} — КРАСНА`;
+      document.getElementById('pdpCrumb').textContent = p.title;
+      document.getElementById('pdpBadge').textContent = p.badge;
+      document.getElementById('pdpCat').textContent = CATEGORY_LABELS[p.category];
+      document.getElementById('pdpTitle').textContent = p.title.toUpperCase();
+      document.getElementById('pdpPrice').textContent = fmtPrice(p.price);
+      document.getElementById('pdpDesc').textContent = p.desc;
+      document.getElementById('pdpMat').textContent = p.material;
+      document.getElementById('pdpHours').textContent = p.hours;
+      document.getElementById('pdpStock').textContent = p.stock;
+      if (p.symbol) document.getElementById('pdpSymbol').textContent = p.symbol;
+      if (p.care) document.getElementById('pdpCare').textContent = p.care;
+
+      const gallery = p.gallery || [p.image, 'assets/img/macro-embroidery.jpg'];
+      const mainImg = document.getElementById('pdpMainImg');
+      mainImg.src = gallery[0];
+      mainImg.alt = p.title;
+
+      const thumbsEl = document.getElementById('pdpThumbs');
+      thumbsEl.innerHTML = gallery.map((src, i) => `<button type="button" class="pdp__thumb ${i === 0 ? 'is-active' : ''}" data-src="${src}"><img src="${src}" alt="" /></button>`).join('');
+      thumbsEl.querySelectorAll('.pdp__thumb').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          mainImg.src = btn.dataset.src;
+          thumbsEl.querySelectorAll('.pdp__thumb').forEach((b) => b.classList.toggle('is-active', b === btn));
+        });
+      });
+
+      let chosenSize = p.sizes[0];
+      const sizesEl = document.getElementById('pdpSizes');
+      sizesEl.innerHTML = p.sizes.map((s, i) => `<button type="button" class="size-btn ${i === 0 ? 'is-active' : ''}" data-size="${s}">${s}</button>`).join('');
+      sizesEl.querySelectorAll('.size-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          chosenSize = btn.dataset.size;
+          sizesEl.querySelectorAll('.size-btn').forEach((b) => b.classList.toggle('is-active', b === btn));
+        });
+      });
+
+      document.getElementById('pdpAddBtn').addEventListener('click', () => addToCart(p, chosenSize));
+
+      const related = PRODUCTS.filter((x) => x.id !== p.id).slice(0, 3);
+      document.getElementById('pdpRelated').innerHTML = related.map((r) => `
+        <article class="pcard">
+          <div class="pcard__media">
+            <a href="product.html?id=${r.id}" style="display:block;width:100%;height:100%;"><img src="${r.image}" alt="${r.title}" class="pcard__img" /></a>
+          </div>
+          <div class="pcard__foot">
+            <div>
+              <div class="pcard__kicker"><span class="pcard__tag pcard__tag--crimson">${r.badge}</span><span class="pcard__dot">·</span><span>${r.hours}</span></div>
+              <h3 class="pcard__title"><a href="product.html?id=${r.id}">${r.title}</a></h3>
+            </div>
+            <div class="pcard__price">${fmtPrice(r.price)}</div>
+          </div>
+        </article>
+      `).join('');
+    });
+  </script>
+</body>
+</html>

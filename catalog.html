@@ -1,0 +1,252 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Витрина · Каталог — КРАСНА</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=Triodion&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header header--obsidian">
+    <div class="header__inner">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="24" height="24" fill="none"><path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="currentColor" stroke-width="2.2"/><path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/></svg>
+        <span class="brand__name">КРАСНА</span>
+      </a>
+      <nav class="nav">
+        <a href="lookbook.html" class="nav__link">Лукбук</a>
+        <a href="catalog.html" class="nav__link is-active">Витрина</a>
+        <a href="bespoke.html" class="nav__link">По&nbsp;меркам</a>
+        <a href="about.html" class="nav__link">О&nbsp;бренде</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="cart-btn" id="openCartBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-btn__text">Корзина</span>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="catalog.html" class="mobile-menu__link">Витрина · 18&nbsp;вещей</a>
+      <a href="lookbook.html" class="mobile-menu__link">Лукбук</a>
+      <a href="bespoke.html" class="mobile-menu__link">Пошив по&nbsp;меркам</a>
+      <a href="about.html" class="mobile-menu__link">О&nbsp;бренде</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Dramatic Obsidian Hero -->
+    <section class="in-hero">
+      <div class="in-hero__bg"><img src="assets/img/hero-main.jpg" alt="КРАСНА — Витрина" /></div>
+      <div class="in-hero__scrim"></div>
+      <div class="container in-hero__in">
+        <div>
+          <div class="in-crumbs"><a href="index.html">Главная</a> / Витрина</div>
+          <h1 class="in-hero__title">ВИТРИНА <span class="h2--crimson">КРАСНА</span></h1>
+        </div>
+        <p class="in-hero__lead">Одежда и&nbsp;кокошники ручной работы в&nbsp;тираже 1–3&nbsp;экземпляра. Любую модель можем повторить точно по&nbsp;вашим меркам без доплаты за&nbsp;лекала</p>
+      </div>
+    </section>
+
+    <!-- Signature Double Cross-Stitch Ribbon -->
+    <div class="ornament-band" aria-hidden="true">
+      <div class="ornament-row ornament-row--left"></div>
+      <div class="ornament-ribbon">
+        <div class="ornament-ribbon__track">
+          <span>ручная вышивка</span><i></i><span>100% лён и&nbsp;бархат</span><i></i><span>кокошники в&nbsp;городе</span><i></i><span>тираж 1–3&nbsp;штуки</span><i></i><span>по&nbsp;своим правилам</span><i></i>
+          <span>ручная вышивка</span><i></i><span>100% лён и&nbsp;бархат</span><i></i><span>кокошники в&nbsp;городе</span><i></i><span>тираж 1–3&nbsp;штуки</span><i></i><span>по&nbsp;своим правилам</span><i></i>
+        </div>
+      </div>
+      <div class="ornament-row ornament-row--right"></div>
+    </div>
+
+    <section class="in-sec">
+      <div class="container">
+        <div class="cat-tools">
+          <div class="cat-search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="catSearch" placeholder="Найти бомбер, сарафан, кокошник..." />
+          </div>
+          <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+            <label class="toggle-stock"><input type="checkbox" id="onlyStock" /><span>Только в&nbsp;наличии</span></label>
+            <select id="catSort" class="sort-select" aria-label="Сортировка">
+              <option value="featured">Сначала хиты</option>
+              <option value="price-asc">Сначала дешевле</option>
+              <option value="price-desc">Сначала дороже</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="tabs-bar" id="catFilterBar" style="position:static;">
+          <div class="tabs">
+            <button type="button" class="tab is-active" data-filter="all">Все<sup>18</sup></button>
+            <button type="button" class="tab" data-filter="outerwear">Верхняя одежда<sup>4</sup></button>
+            <button type="button" class="tab" data-filter="dresses">Платья и&nbsp;сарафаны<sup>5</sup></button>
+            <button type="button" class="tab" data-filter="shirts">Рубахи и&nbsp;корсеты<sup>4</sup></button>
+            <button type="button" class="tab" data-filter="accessories">Кокошники и&nbsp;аксессуары<sup>5</sup></button>
+          </div>
+        </div>
+
+        <div class="grid-18" id="fullCatalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- Juicy Full-Bleed Crimson Editorial CTA (Signature Block 2 Style) -->
+    <section class="manifest manifest--duo">
+      <div class="manifest__frame">
+        <div class="manifest__bg"><img src="assets/img/block5-duo-crimson.jpg" alt="Пошив по меркам КРАСНА" class="manifest__img manifest__img--right" style="transform:none;" /></div>
+        <div class="manifest__glow"></div>
+        <div class="container manifest__inner manifest__inner--left">
+          <div class="manifest__content manifest__content--left">
+            <h2 class="manifest__title">НЕ&nbsp;НАШЛИ НУЖНЫЙ<br/>РАЗМЕР ИЛИ ОТТЕНОК</h2>
+            <p class="manifest__text manifest__text--left">Сошьём любую модель из&nbsp;витрины под ваш рост, поменяем длину рукава или цвет вышивки без доплаты за&nbsp;индивидуальные лекала</p>
+            <div class="manifest__actions">
+              <a href="bespoke.html" class="btn btn--obsidian">Заказать по&nbsp;своим меркам →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div>
+          <span class="footer__lbl">КАТЕГОРИИ</span>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Верхняя одежда</a></li>
+            <li><a href="catalog.html">Платья и&nbsp;сарафаны</a></li>
+            <li><a href="catalog.html">Рубахи и&nbsp;корсеты</a></li>
+            <li><a href="catalog.html">Кокошники и&nbsp;аксессуары</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">МАСТЕРСКАЯ</span>
+          <ul class="footer__list">
+            <li>Москва, Хлебозавод №9, стр.&nbsp;16</li>
+            <li>Примерки по&nbsp;записи: вт–вс, 12:00–20:00</li>
+            <li>Доставка СДЭК и&nbsp;по&nbsp;всему миру</li>
+            <li>Возврат готовых вещей — 14&nbsp;дней</li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">СВЯЗЬ</span>
+          <ul class="footer__list">
+            <li><a href="mailto:hello@krasna-atelier.ru">hello@krasna-atelier.ru</a></li>
+            <li><a href="contacts.html">Telegram: @krasna_atelier</a></li>
+            <li><a href="contacts.html">Instagram: @krasna.code</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__wordmark-mask"><div class="footer__wordmark">КРАСНА</div></div>
+      <div class="footer__bottom">
+        <span>© 2026 КРАСНА · Мастерская современной русской одежды</span>
+        <a href="https://vertinskaya.pro/" target="_blank" rel="noopener noreferrer" class="footer__credit">Разработка сайта — vertinskaya.pro</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="drawer drawer--cart" id="cartDrawer" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title">КОРЗИНА</h2>
+      <button type="button" class="drawer__close drawer__close--inline" id="closeCartBtn" aria-label="Закрыть"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="cart__body" id="cartItems"></div>
+    <div class="cart__footer" id="cartFooter">
+      <div class="cart__summary"><span>Итого</span><strong id="cartTotal">0&nbsp;₽</strong></div>
+      <form class="cart__checkout" id="cartCheckoutForm">
+        <input type="text" id="cartContact" placeholder="Ваш Telegram или телефон" required />
+        <button type="submit" class="btn btn--crimson btn--full">Оформить заказ</button>
+      </form>
+      <div class="form-feedback" id="cartFeedback"></div>
+    </div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <script src="shared.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const { PRODUCTS, CATEGORY_LABELS, fmtPrice, addToCart, initCommonUI } = window.KRASNA;
+      initCommonUI();
+      let filter = 'all', sort = 'featured', query = '', stockOnly = false;
+      const grid = document.getElementById('fullCatalogGrid');
+
+      function render() {
+        let items = PRODUCTS.filter((p) => {
+          if (filter !== 'all' && p.category !== filter) return false;
+          if (stockOnly && !p.inStock) return false;
+          if (query && !p.title.toLowerCase().includes(query) && !p.desc.toLowerCase().includes(query)) return false;
+          return true;
+        });
+        if (sort === 'price-asc') items.sort((a, b) => a.price - b.price);
+        else if (sort === 'price-desc') items.sort((a, b) => b.price - a.price);
+        else items.sort((a, b) => Number(b.featured) - Number(a.featured));
+
+        grid.innerHTML = items.map((p) => {
+          const isWide = filter === 'all' && sort === 'featured' && !query && !stockOnly && p.wide;
+          const isRed = p.badge === 'Хит' || p.badge === '1 шт.';
+          return `
+            <article class="pcard ${isWide ? 'pcard--wide' : ''}">
+              <div class="pcard__media">
+                <a href="product.html?id=${p.id}" style="display:block;width:100%;height:100%;">
+                  <img src="${p.image}" alt="${p.title}" class="pcard__img" loading="lazy" />
+                </a>
+                <div class="pcard__quick">
+                  <a href="product.html?id=${p.id}" class="pcard__open" style="display:flex;align-items:center;justify-content:center;">Открыть вещь</a>
+                  <button type="button" class="pcard__add" data-add="${p.id}">+ В корзину</button>
+                </div>
+              </div>
+              <div class="pcard__foot">
+                <div>
+                  <div class="pcard__kicker">
+                    <span class="pcard__tag ${isRed ? 'pcard__tag--crimson' : ''}">${p.badge}</span>
+                    <span class="pcard__dot">·</span>
+                    <span>${CATEGORY_LABELS[p.category]}</span>
+                    <span class="pcard__dot">·</span>
+                    <span>${p.hours}</span>
+                  </div>
+                  <h3 class="pcard__title"><a href="product.html?id=${p.id}">${p.title}</a></h3>
+                </div>
+                <div class="pcard__price">${fmtPrice(p.price)}</div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('[data-add]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const p = PRODUCTS.find((x) => x.id === btn.dataset.add);
+            if (p) addToCart(p, p.sizes[0]);
+          });
+        });
+      }
+
+      document.querySelectorAll('#catFilterBar .tab').forEach((c) => {
+        c.addEventListener('click', () => {
+          filter = c.dataset.filter;
+          document.querySelectorAll('#catFilterBar .tab').forEach((x) => x.classList.toggle('is-active', x === c));
+          render();
+        });
+      });
+      document.getElementById('catSort').addEventListener('change', (e) => { sort = e.target.value; render(); });
+      document.getElementById('catSearch').addEventListener('input', (e) => { query = e.target.value.trim().toLowerCase(); render(); });
+      document.getElementById('onlyStock').addEventListener('change', (e) => { stockOnly = e.target.checked; render(); });
+      render();
+    });
+  </script>
+</body>
+</html>

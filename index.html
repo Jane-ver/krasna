@@ -1,0 +1,631 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КРАСНА — дерзкая русская одежда ручной работы</title>
+  <meta name="description" content="Авторская мастерская современной русской одежды: рубахи с ручной вышивкой, сарафаны, бомберы, душегреи, корсеты и кокошники. Тираж 1–3 штуки и пошив по меркам." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=Triodion&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Opening Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__mark">
+        <svg viewBox="0 0 48 48" width="44" height="44" fill="none" aria-hidden="true">
+          <path d="M24 4L44 24L24 44L4 24L24 4Z" stroke="#CC1116" stroke-width="3"/>
+          <path d="M24 14L34 24L24 34L14 24L24 14Z" fill="#CC1116"/>
+          <rect x="21.5" y="21.5" width="5" height="5" fill="#FFFFFF"/>
+        </svg>
+      </div>
+      <div class="preloader__word">КРАСНА</div>
+      <div class="preloader__bar"><span class="preloader__fill" id="preloaderFill"></span></div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Site Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="brand" aria-label="КРАСНА — наверх">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true">
+          <path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/>
+        </svg>
+        <span class="brand__name">КРАСНА</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="lookbook.html" class="nav__link">Лукбук</a>
+        <a href="#catalog" class="nav__link">Витрина</a>
+        <a href="#macro" class="nav__link">Вышивка</a>
+        <a href="#craft" class="nav__link">Процесс</a>
+        <a href="#atelier" class="nav__link">По&nbsp;меркам</a>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Открыть корзину">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7z"/>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="cart-btn__text">Корзина</span>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="#catalog" class="mobile-menu__link">Витрина · 18&nbsp;вещей</a>
+      <a href="#macro" class="mobile-menu__link">Узор вблизи</a>
+      <a href="#craft" class="mobile-menu__link">Как рождается вещь</a>
+      <a href="#atelier" class="mobile-menu__link">Пошив по&nbsp;меркам</a>
+      <a href="lookbook.html" class="mobile-menu__link">Лукбук</a>
+      <a href="about.html" class="mobile-menu__link">О&nbsp;бренде</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================================================
+         BLOCK 1 · HERO (EXACT 25:3161)
+    ============================================================= -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img
+          src="assets/img/hero-main.jpg"
+          alt="Модель в кокошнике ручной работы и оверсайз-бомбере из льна с красной вышивкой КРАСНА"
+          class="hero__img"
+          id="heroImg"
+        />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="hero__stitch" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__top-meta">
+          <span>Мастерская ручной одежды в&nbsp;Москве</span>
+          <span>Тираж 1–3&nbsp;экземпляра</span>
+        </div>
+
+        <div class="hero__middle">
+          <div class="hero__brand-display" aria-label="КРАСНА">
+            <span class="hero__char">К</span><span class="hero__char">Р</span><span class="hero__char">А</span><span class="hero__char">С</span><span class="hero__char">Н</span><span class="hero__char">А</span>
+          </div>
+          <h1 class="hero__subtitle">
+            <span class="hero__subline">РУССКИЙ КОД</span>
+            <span class="hero__subline">ПО&nbsp;СВОИМ ПРАВИЛАМ</span>
+          </h1>
+        </div>
+
+        <div class="hero__footer">
+          <a href="#manifest" class="hero__scroll" aria-label="Прокрутить вниз">
+            <span>ЛИСТАЙ</span>
+            <span class="hero__scroll-line"></span>
+          </a>
+
+          <div class="hero__side">
+            <p class="hero__lead">
+              Шьём и&nbsp;вышиваем вручную одежду из&nbsp;сырого льна, бархата и&nbsp;хлопка. Бомберы с&nbsp;узорочьем, сарафаны под грубые ботинки и&nbsp;кокошники, которые хочется носить в&nbsp;городе
+            </p>
+            <div class="hero__cta">
+              <a href="#catalog" class="btn btn--crimson" data-magnetic>
+                <span>Смотреть 18&nbsp;вещей</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+              <a href="#atelier" class="btn btn--ghost" data-magnetic>Пошив по&nbsp;меркам</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SIGNATURE DOUBLE CROSS-STITCH ORNAMENT MARQUEE
+    ============================================================= -->
+    <div class="ornament-band" aria-hidden="true">
+      <div class="ornament-row ornament-row--left"></div>
+      <div class="ornament-ribbon">
+        <div class="ornament-ribbon__track" id="marqueeTrackTop">
+          <span>ручная вышивка</span><i></i>
+          <span>100% лён и&nbsp;бархат</span><i></i>
+          <span>кокошники в&nbsp;городе</span><i></i>
+          <span>тираж 1–3&nbsp;штуки</span><i></i>
+          <span>по&nbsp;своим правилам</span><i></i>
+          <span>ручная вышивка</span><i></i>
+          <span>100% лён и&nbsp;бархат</span><i></i>
+          <span>кокошники в&nbsp;городе</span><i></i>
+          <span>тираж 1–3&nbsp;штуки</span><i></i>
+          <span>по&nbsp;своим правилам</span><i></i>
+        </div>
+      </div>
+      <div class="ornament-row ornament-row--right"></div>
+    </div>
+
+    <!-- ============================================================
+         BLOCK 2 · CRIMSON MANIFESTO (LUXURY SPLIT-CURTAIN REVEAL)
+    ============================================================= -->
+    <section class="manifest" id="manifest">
+      <div class="manifest__frame" id="manifestFrame">
+        <div class="manifest__curtain manifest__curtain--left" aria-hidden="true"></div>
+        <div class="manifest__curtain manifest__curtain--right" aria-hidden="true"></div>
+        <div class="manifest__bg">
+          <img
+            src="assets/img/block2-crimson.jpg"
+            alt="Модель в бисерном головном уборе, красных очках и льняном жакете с русской вышивкой"
+            class="manifest__img"
+            id="manifestImg"
+          />
+        </div>
+        <div class="manifest__glow" aria-hidden="true"></div>
+
+        <div class="container manifest__inner">
+          <div class="manifest__content">
+            <h2 class="manifest__title" data-reveal-lines>
+              <span class="manifest__mask"><span>НЕ&nbsp;МУЗЕЙНЫЙ КОСТЮМ,</span></span>
+              <span class="manifest__mask"><span>А&nbsp;ЖИВОЙ ХАРАКТЕР</span></span>
+            </h2>
+            <p class="manifest__text" data-reveal>
+              Мы&nbsp;убрали сувенирную пыль и&nbsp;оставили главное: плотный лён, жгучий алый крестик, честную ручную работу и&nbsp;крой, в&nbsp;котором удобно идти хоть на&nbsp;выставку, хоть на&nbsp;ночной рейв
+            </p>
+            <div class="manifest__inset-wrap" id="manifestInset">
+              <img src="assets/img/block2-inset.jpg" alt="Портрет в вышитой льняной рубахе КРАСНА" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BLOCK 3 · ВИТРИНА · 18 ВЕЩЕЙ (GALLERY WHITE, EXACT 25:3161)
+    ============================================================= -->
+    <section class="catalog" id="catalog">
+      <div class="container">
+        <div class="catalog__top">
+          <h2 class="h2">ВИТРИНА</h2>
+          <p class="catalog__note">Каждая вещь шьётся в&nbsp;мастерской вручную. Выбирайте<br/>готовый размер или заказывайте по&nbsp;своим&nbsp;меркам</p>
+        </div>
+
+        <div class="tabs-bar" id="filterBar" role="tablist" aria-label="Категории одежды">
+          <div class="tabs" id="tabsTrack">
+            <button type="button" class="tab is-active" data-filter="all" role="tab" aria-selected="true">Все<sup>18</sup></button>
+            <button type="button" class="tab" data-filter="outerwear" role="tab" aria-selected="false">Верхняя одежда<sup>4</sup></button>
+            <button type="button" class="tab" data-filter="dresses" role="tab" aria-selected="false">Платья и&nbsp;сарафаны<sup>5</sup></button>
+            <button type="button" class="tab" data-filter="shirts" role="tab" aria-selected="false">Рубахи и&nbsp;корсеты<sup>4</sup></button>
+            <button type="button" class="tab" data-filter="accessories" role="tab" aria-selected="false">Кокошники и&nbsp;аксессуары<sup>5</sup></button>
+            <span class="tabs__ink" id="tabsInk" aria-hidden="true"></span>
+          </div>
+
+          <div class="sort-wrap">
+            <label for="catalogSort" class="sr-only">Сортировка</label>
+            <select id="catalogSort" class="sort-select">
+              <option value="featured">Сначала хиты</option>
+              <option value="price-asc">Сначала дешевле</option>
+              <option value="price-desc">Сначала дороже</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-18" id="catalogGrid">
+          <!-- 18 photorealistic product cards rendered by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BLOCK 4 · УЗОР ВБЛИЗИ (FULL-BLEED + LIVE 2x OPTICAL LOUPE)
+    ============================================================= -->
+    <section class="macro" id="macro">
+      <div class="macro__bg">
+        <img
+          src="assets/img/macro-embroidery.jpg"
+          alt="Макро-фото ручной красной вышивки крестом и речного жемчуга на льне"
+          class="macro__img"
+          id="macroImg"
+        />
+      </div>
+      <div class="macro__scrim"></div>
+
+      <div class="container macro__top">
+        <h2 class="h2 h2--white">УЗОР ВБЛИЗИ</h2>
+        <p class="macro__hint">Водите лупой по&nbsp;вышивке или выберите деталь снизу — покажем стежки, нить и&nbsp;смысл знака</p>
+      </div>
+
+      <!-- Live Interactive 2x Optical Loupe -->
+      <div class="loupe-stage" id="loupeStage">
+        <div class="loupe" id="opticalLoupe" aria-hidden="true">
+          <div class="loupe__lens" id="loupeLens"></div>
+          <span class="loupe__cross-h"></span>
+          <span class="loupe__cross-v"></span>
+        </div>
+        <div class="loupe__tag" id="loupeTag" aria-hidden="true">
+          <span class="loupe__line"></span>
+          <div class="loupe__pill">
+            <strong id="loupeTagTitle">Ромб-репейник · 2×</strong>
+            <span id="loupeTagSub">Двойной крест · шёлк киноварь</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom 4-Column Interactive Editorial Dock -->
+      <div class="container macro__dock-wrap">
+        <div class="macro__dock" id="macroDock" role="tablist" aria-label="Детали вышивки">
+          <button type="button" class="m-tab is-active" data-spot="0" role="tab" aria-selected="true">
+            <div class="m-tab__top"><span class="m-tab__n">01</span><span class="m-tab__hours">14&nbsp;часов вручную</span></div>
+            <h3 class="m-tab__name">РОМБ-РЕПЕЙНИК</h3>
+            <p class="m-tab__desc">Главный знак северной вышивки. Мы&nbsp;увеличили масштаб крестика в&nbsp;три раза — получилась острая графика, которая читается с&nbsp;десяти метров</p>
+          </button>
+
+          <button type="button" class="m-tab" data-spot="1" role="tab" aria-selected="false">
+            <div class="m-tab__top"><span class="m-tab__n">02</span><span class="m-tab__hours">9&nbsp;часов</span></div>
+            <h3 class="m-tab__name">РЕЧНОЙ ЖЕМЧУГ</h3>
+            <p class="m-tab__desc">Натуральные жемчужины пришиваем вручную в&nbsp;центр каждого ромба. На&nbsp;свету они дают живой матовый блик без пластикового блеска</p>
+          </button>
+
+          <button type="button" class="m-tab" data-spot="2" role="tab" aria-selected="false">
+            <div class="m-tab__top"><span class="m-tab__n">03</span><span class="m-tab__hours">11&nbsp;часов</span></div>
+            <h3 class="m-tab__name">ПТИЦА И&nbsp;ВЕТВЬ</h3>
+            <p class="m-tab__desc">Силуэт птицы перенесён с&nbsp;архивных вологодских полотенец XIX&nbsp;века, но&nbsp;собран в&nbsp;чистой контрастной палитре без лишней пестроты</p>
+          </button>
+
+          <button type="button" class="m-tab" data-spot="3" role="tab" aria-selected="false">
+            <div class="m-tab__top"><span class="m-tab__n">04</span><span class="m-tab__hours">280&nbsp;г/м²</span></div>
+            <h3 class="m-tab__name">СЫРОЙ ЛЁН</h3>
+            <p class="m-tab__desc">Тяжёлый некрашеный лён с&nbsp;живым плетением. Перед раскроем стираем ткань с&nbsp;энзимами — она мягкая к&nbsp;телу и&nbsp;не&nbsp;садится после стирки</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BLOCK 5 · КАК РОЖДАЕТСЯ ВЕЩЬ (STAGGERED PARALLAX STRIP)
+    ============================================================= -->
+    <section class="craft" id="craft">
+      <div class="container">
+        <div class="head-row head-row--clean">
+          <h2 class="h2">КАК РОЖДАЕТСЯ ВЕЩЬ</h2>
+        </div>
+
+        <div class="craft__grid">
+          <article class="cstep" data-parallax-col="up">
+            <div class="cstep__head">
+              <span class="cstep__num">01</span>
+              <span class="cstep__time">День 1–2</span>
+            </div>
+            <div class="cstep__media" data-wipe>
+              <img src="assets/img/craft-01.jpg" alt="Отбор льна и эскиз" loading="lazy" />
+            </div>
+            <h3 class="cstep__title">ОТБОР ЛЬНА И&nbsp;ЭСКИЗ</h3>
+            <p class="cstep__text">Берём плотный белорусский и&nbsp;костромской лён, умягчаем его в&nbsp;стирке с&nbsp;энзимами, чтобы ткань держала форму и&nbsp;не&nbsp;кололась</p>
+          </article>
+
+          <article class="cstep cstep--down" data-parallax-col="down">
+            <div class="cstep__head">
+              <span class="cstep__num">02</span>
+              <span class="cstep__time">До&nbsp;40&nbsp;часов</span>
+            </div>
+            <div class="cstep__media" data-wipe>
+              <img src="assets/img/craft-02.jpg" alt="Ручная вышивка крестом" loading="lazy" />
+            </div>
+            <h3 class="cstep__title">РУЧНАЯ ВЫШИВКА</h3>
+            <p class="cstep__text">Каждый орнамент раскладываем вручную под конкретный размер. Никакой машинной штамповки — видны живые стежки и&nbsp;узелки</p>
+          </article>
+
+          <article class="cstep" data-parallax-col="up">
+            <div class="cstep__head">
+              <span class="cstep__num">03</span>
+              <span class="cstep__time">День 8–11</span>
+            </div>
+            <div class="cstep__media" data-wipe>
+              <img src="assets/img/craft-03.jpg" alt="Современный крой на манекене" loading="lazy" />
+            </div>
+            <h3 class="cstep__title">СОВРЕМЕННЫЙ КРОЙ</h3>
+            <p class="cstep__text">Собираем вещи на&nbsp;актуальных лекалах: спущенное плечо, глубокие карманы, усиленные швы — чтобы носить каждый день с&nbsp;кроссовками</p>
+          </article>
+
+          <article class="cstep cstep--down" data-parallax-col="down">
+            <div class="cstep__head">
+              <span class="cstep__num">04</span>
+              <span class="cstep__time">День 12–14</span>
+            </div>
+            <div class="cstep__media" data-wipe>
+              <img src="assets/img/craft-04.jpg" alt="Номерная бирка и хлопковый мешок" loading="lazy" />
+            </div>
+            <h3 class="cstep__title">НОМЕРНАЯ БИРКА</h3>
+            <p class="cstep__text">Внутри каждой вещи — льняная бирка с&nbsp;номером экземпляра и&nbsp;именем мастерицы. Отправляем в&nbsp;хлопковом мешке с&nbsp;алой лентой</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BLOCK 5.5 · MIRRORED CRIMSON EDITORIAL DUO (SPLIT-CURTAIN REVEAL)
+    ============================================================= -->
+    <section class="manifest manifest--duo" id="editorialDuo">
+      <div class="manifest__frame" id="duoFrame">
+        <div class="manifest__curtain manifest__curtain--left" aria-hidden="true"></div>
+        <div class="manifest__curtain manifest__curtain--right" aria-hidden="true"></div>
+        <div class="manifest__bg">
+          <img
+            src="assets/img/block5-duo-crimson.jpg"
+            alt="Две модели КРАСНА в вышитом льняном жакете, чёрном блейзере и бисерном ободке на алом фоне"
+            class="manifest__img manifest__img--right"
+            id="duoImg"
+          />
+        </div>
+        <div class="manifest__glow" aria-hidden="true"></div>
+
+        <div class="container manifest__inner manifest__inner--left">
+          <div class="manifest__content manifest__content--left">
+            <h2 class="manifest__title">
+              <span class="manifest__mask"><span>ОБРАЗЫ ДЛЯ&nbsp;ТЕХ,</span></span>
+              <span class="manifest__mask"><span>КТО НЕ&nbsp;СЛИВАЕТСЯ</span></span>
+            </h2>
+            <p class="manifest__text manifest__text--left">
+              Каждую коллекцию мы&nbsp;снимаем вживую на&nbsp;улицах Москвы и&nbsp;собираем в&nbsp;капсулы: вышитый лён, чёрная шерсть, кокошники и&nbsp;алый акцент, которые легко миксуются друг с&nbsp;другом
+            </p>
+            <div class="manifest__actions">
+              <a href="lookbook.html" class="btn btn--obsidian" data-magnetic>
+                <span>Смотреть лукбук</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE DOUBLE CROSS-STITCH DIVIDER -->
+    <div class="ornament-band" aria-hidden="true">
+      <div class="ornament-row ornament-row--left"></div>
+      <div class="ornament-ribbon">
+        <div class="ornament-ribbon__track">
+          <span>ручная вышивка</span><i></i>
+          <span>100% лён и&nbsp;бархат</span><i></i>
+          <span>кокошники в&nbsp;городе</span><i></i>
+          <span>тираж 1–3&nbsp;штуки</span><i></i>
+          <span>по&nbsp;своим правилам</span><i></i>
+          <span>ручная вышивка</span><i></i>
+          <span>100% лён и&nbsp;бархат</span><i></i>
+          <span>кокошники в&nbsp;городе</span><i></i>
+          <span>тираж 1–3&nbsp;штуки</span><i></i>
+          <span>по&nbsp;своим правилам</span><i></i>
+        </div>
+      </div>
+      <div class="ornament-row ornament-row--right"></div>
+    </div>
+
+    <!-- ============================================================
+         BLOCK 6 · СОШЬЁМ ПО ВАШИМ МЕРКАМ (CRIMSON TEXTILE + OBSIDIAN CARD)
+    ============================================================= -->
+    <section class="atelier" id="atelier">
+      <div class="atelier__bg">
+        <img src="assets/img/macro-embroidery.jpg" alt="" id="atelierBgImg" />
+      </div>
+      <div class="atelier__overlay"></div>
+
+      <div class="container atelier__grid">
+        <div class="atelier__left">
+          <h2 class="h2 h2--white atelier__title">СОШЬЁМ<br/>ПО&nbsp;ВАШИМ<br/>МЕРКАМ</h2>
+          <p class="atelier__lead">
+            Повторим любую модель из&nbsp;витрины под ваш рост или соберём образ с&nbsp;нуля для съёмки, сцены и&nbsp;особенного вечера. Выбирайте ткань, оттенок нити и&nbsp;посадку
+          </p>
+
+          <div class="atelier__master">
+            <div class="atelier__avatar">
+              <img src="assets/img/craft-master.jpg" alt="Алёна Красных, основатель КРАСНА" />
+            </div>
+            <div>
+              <strong>Алёна Красных</strong>
+              <span class="atelier__role">основатель КРАСНА</span>
+              <span class="atelier__reply">Отвечу лично в&nbsp;течение дня, покажу лён и&nbsp;шёлк по&nbsp;видео</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="atelier__card">
+          <div class="atelier__card-head">
+            <span>Заявка на&nbsp;индивидуальный пошив</span>
+            <span class="atelier__card-brand">
+              <svg viewBox="0 0 32 32" width="16" height="16" fill="none" aria-hidden="true">
+                <path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="#FFFFFF" stroke-width="2.4"/>
+                <path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/>
+              </svg>
+              <strong>КРАСНА</strong>
+            </span>
+          </div>
+
+          <form id="bespokeForm" novalidate>
+            <div class="atelier__pills" id="bespokePills" role="group" aria-label="Выберите вещь">
+              <button type="button" class="pill-dark is-active" data-item="Бомбер / Душегрея">Бомбер / Душегрея</button>
+              <button type="button" class="pill-dark" data-item="Сарафан / Платье">Сарафан / Платье</button>
+              <button type="button" class="pill-dark" data-item="Рубаха / Корсет">Рубаха / Корсет</button>
+              <button type="button" class="pill-dark" data-item="Кокошник">Кокошник</button>
+              <button type="button" class="pill-dark" data-item="Полный образ">Полный образ</button>
+            </div>
+
+            <div class="atelier__fields">
+              <div class="field-dark">
+                <label for="bfName">Как к&nbsp;вам обращаться</label>
+                <input type="text" id="bfName" name="name" placeholder="Мария" required />
+              </div>
+              <div class="field-dark">
+                <label for="bfContact">Telegram или телефон</label>
+                <input type="text" id="bfContact" name="contact" placeholder="@username или +7 999 000-00-00" required />
+              </div>
+              <div class="field-dark">
+                <label for="bfNote">Пожелания по&nbsp;росту, цвету или дате</label>
+                <input type="text" id="bfNote" name="note" placeholder="Рост 174, хочется алый сарафан чуть длиннее" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--crimson btn--full" data-magnetic>
+              <span>Отправить заявку мастеру</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+            <p class="atelier__card-hint">Сначала согласуем ткань и&nbsp;эскиз — предоплата только после утверждения</p>
+            <div class="form-feedback" id="bespokeFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       BLOCK 7 · ARCHITECTURAL OBSIDIAN FOOTER (EXACT 25:3161 · 3 COLS)
+  ============================================================= -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div>
+          <span class="footer__lbl">КАТЕГОРИИ</span>
+          <ul class="footer__list">
+            <li><a href="#catalog" data-quick-filter="outerwear">Верхняя одежда</a></li>
+            <li><a href="#catalog" data-quick-filter="dresses">Платья и&nbsp;сарафаны</a></li>
+            <li><a href="#catalog" data-quick-filter="shirts">Рубахи и&nbsp;корсеты</a></li>
+            <li><a href="#catalog" data-quick-filter="accessories">Кокошники и&nbsp;аксессуары</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">МАСТЕРСКАЯ</span>
+          <ul class="footer__list">
+            <li>Москва, Хлебозавод №9, стр.&nbsp;16</li>
+            <li>Примерки по&nbsp;записи: вт–вс, 12:00–20:00</li>
+            <li>Доставка СДЭК и&nbsp;по&nbsp;всему миру</li>
+            <li>Возврат готовых вещей — 14&nbsp;дней</li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">СВЯЗЬ</span>
+          <ul class="footer__list">
+            <li><a href="mailto:hello@krasna-atelier.ru">hello@krasna-atelier.ru</a></li>
+            <li><a href="contacts.html">Telegram: @krasna_atelier</a></li>
+            <li><a href="contacts.html">Instagram: @krasna.code</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__wordmark-mask" aria-hidden="true">
+        <div class="footer__wordmark" id="footerWordmark">КРАСНА</div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 КРАСНА · Мастерская современной русской одежды</span>
+        <a href="https://vertinskaya.pro/" target="_blank" rel="noopener noreferrer" class="footer__credit">
+          Разработка сайта — vertinskaya.pro
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SLIDE-OVER PRODUCT QUICK-VIEW DRAWER
+  ============================================================= -->
+  <div class="drawer-backdrop" id="productBackdrop" aria-hidden="true"></div>
+  <aside class="drawer drawer--product" id="productDrawer" role="dialog" aria-modal="true" aria-labelledby="pdTitle" aria-hidden="true">
+    <button type="button" class="drawer__close" id="closeProductBtn" aria-label="Закрыть карточку товара">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+
+    <div class="pd__scroll">
+      <div class="pd__media">
+        <img src="" alt="" id="pdImg" />
+      </div>
+
+      <div class="pd__body">
+        <div class="pd__kicker">
+          <span id="pdBadge" class="pd__tag"></span>
+          <span>·</span>
+          <span id="pdCat"></span>
+        </div>
+        <h2 class="pd__title" id="pdTitle"></h2>
+        <div class="pd__price" id="pdPrice"></div>
+        <p class="pd__desc" id="pdDesc"></p>
+
+        <div class="pd__meta-grid">
+          <div class="pd__meta-item"><span>Ткань</span><strong id="pdMaterial"></strong></div>
+          <div class="pd__meta-item"><span>Ручная работа</span><strong id="pdHours"></strong></div>
+          <div class="pd__meta-item"><span>Наличие</span><strong id="pdStock"></strong></div>
+        </div>
+
+        <div class="pd__sizes">
+          <div class="pd__sizes-head">
+            <span>Размер</span>
+            <span class="pd__size-hint">По&nbsp;меркам — без доплаты</span>
+          </div>
+          <div class="pd__size-list" id="pdSizeList"></div>
+        </div>
+
+        <div class="pd__actions">
+          <button type="button" class="btn btn--crimson btn--full" id="pdAddBtn">Добавить в&nbsp;корзину</button>
+          <a href="product.html" class="pd__full-link" id="pdFullLink">Открыть полную страницу товара →</a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       SLIDE-OVER WORKING CART DRAWER
+  ============================================================= -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="drawer drawer--cart" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title" id="cartTitle">КОРЗИНА</h2>
+      <button type="button" class="drawer__close drawer__close--inline" id="closeCartBtn" aria-label="Закрыть корзину">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart__body" id="cartItems"></div>
+
+    <div class="cart__footer" id="cartFooter">
+      <div class="cart__summary">
+        <span>Итого</span>
+        <strong id="cartTotal">0&nbsp;₽</strong>
+      </div>
+      <form class="cart__checkout" id="cartCheckoutForm">
+        <input type="text" id="cartContact" placeholder="Ваш Telegram или телефон" required />
+        <button type="submit" class="btn btn--crimson btn--full">Оформить заказ</button>
+      </form>
+      <div class="form-feedback" id="cartFeedback" role="status" aria-live="polite"></div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

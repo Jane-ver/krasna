@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О бренде — КРАСНА</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=Triodion&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header header--obsidian">
+    <div class="header__inner">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="24" height="24" fill="none"><path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="currentColor" stroke-width="2.2"/><path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/></svg>
+        <span class="brand__name">КРАСНА</span>
+      </a>
+      <nav class="nav">
+        <a href="lookbook.html" class="nav__link">Лукбук</a>
+        <a href="catalog.html" class="nav__link">Витрина</a>
+        <a href="bespoke.html" class="nav__link">По&nbsp;меркам</a>
+        <a href="about.html" class="nav__link is-active">О&nbsp;бренде</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="cart-btn" id="openCartBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-btn__text">Корзина</span>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="catalog.html" class="mobile-menu__link">Витрина</a>
+      <a href="lookbook.html" class="mobile-menu__link">Лукбук</a>
+      <a href="bespoke.html" class="mobile-menu__link">Пошив по&nbsp;меркам</a>
+      <a href="about.html" class="mobile-menu__link">О&nbsp;бренде</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="in-hero">
+      <div class="in-hero__bg"><img src="assets/img/hero-main.jpg" alt="О бренде КРАСНА" /></div>
+      <div class="in-hero__scrim"></div>
+      <div class="container in-hero__in">
+        <div>
+          <div class="in-crumbs"><a href="index.html">Главная</a> / О&nbsp;бренде</div>
+          <div style="font-family:var(--font-display);font-size:clamp(68px,10vw,136px);line-height:0.84;color:var(--crimson);margin-bottom:12px;">КРАСНА</div>
+          <h1 class="h2 h2--white">БЕЗ СУВЕНИРНОЙ ПЫЛИ</h1>
+        </div>
+        <p class="in-hero__lead">В&nbsp;старом русском языке «красная» значит и&nbsp;алая, и&nbsp;красивая. Мы&nbsp;создаём одежду с&nbsp;настоящей ручной вышивкой для тех, кто любит корни, но&nbsp;живёт в&nbsp;сегодняшнем дне</p>
+      </div>
+    </section>
+
+    <div class="ornament-band" aria-hidden="true">
+      <div class="ornament-row ornament-row--left"></div>
+      <div class="ornament-ribbon">
+        <div class="ornament-ribbon__track">
+          <span>основано в&nbsp;москве в&nbsp;2022</span><i></i><span>420+ вещей вручную</span><i></i><span>100% лён и&nbsp;бархат</span><i></i><span>тираж 1–3&nbsp;штуки</span><i></i>
+          <span>основано в&nbsp;москве в&nbsp;2022</span><i></i><span>420+ вещей вручную</span><i></i><span>100% лён и&nbsp;бархат</span><i></i><span>тираж 1–3&nbsp;штуки</span><i></i>
+        </div>
+      </div>
+      <div class="ornament-row ornament-row--right"></div>
+    </div>
+
+    <!-- Signature Crimson Manifesto Panel -->
+    <section class="manifest">
+      <div class="manifest__frame">
+        <div class="manifest__bg"><img src="assets/img/block2-crimson.jpg" alt="Манифест КРАСНА" class="manifest__img" style="transform:none;" /></div>
+        <div class="manifest__glow"></div>
+        <div class="container manifest__inner">
+          <div class="manifest__content">
+            <h2 class="manifest__title">РУССКИЙ КОД<br/>В&nbsp;СОВРЕМЕННОМ ГОРОДЕ</h2>
+            <p class="manifest__text">Всё началось с&nbsp;одного льняного бомбера, вышитого по&nbsp;мотивам бабушкиного рушника. За&nbsp;неделю меня остановили на&nbsp;улице девять раз — так появилась мастерская КРАСНА</p>
+            <div class="manifest__inset-wrap"><img src="assets/img/craft-master.jpg" alt="Алёна Красных" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="in-sec in-sec--crimson" style="border-top:1px solid rgba(255,255,255,0.2);">
+      <div class="container">
+        <h2 class="h2 h2--white" style="margin-bottom:44px;">ТРИ ПРАВИЛА МАСТЕРСКОЙ</h2>
+        <div class="rules__grid">
+          <div class="rule-box"><b>01</b><h3 class="cstep__title" style="color:#fff;margin-bottom:10px;">ЧЕСТНАЯ ВЫШИВКА</h3><p style="margin:0;font-size:15px;line-height:1.48;opacity:0.88;">Никаких машин. Каждая нитка, узелок и&nbsp;жемчужина проложены руками наших мастериц</p></div>
+          <div class="rule-box"><b>02</b><h3 class="cstep__title" style="color:#fff;margin-bottom:10px;">НА&nbsp;КАЖДЫЙ ДЕНЬ</h3><p style="margin:0;font-size:15px;line-height:1.48;opacity:0.88;">Наши сарафаны и&nbsp;бомберы дружат с&nbsp;кроссовками и&nbsp;грубыми ботинками — не&nbsp;лежат в&nbsp;шкафу</p></div>
+          <div class="rule-box"><b>03</b><h3 class="cstep__title" style="color:#fff;margin-bottom:10px;">УВАЖЕНИЕ К&nbsp;ТКАНИ</h3><p style="margin:0;font-size:15px;line-height:1.48;opacity:0.88;">Умягчаем лён энзимами до&nbsp;раскроя, чтобы вещь сразу была мягкой к&nbsp;телу и&nbsp;не&nbsp;садилась</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="in-sec">
+      <div class="container">
+        <div class="catalog__top">
+          <h2 class="h2">КТО ШЬЁТ ВАШИ ВЕЩИ</h2>
+          <a href="contacts.html" class="btn btn--crimson">Прийти в&nbsp;мастерскую →</a>
+        </div>
+        <div class="team__grid">
+          <article>
+            <div class="team__img"><img src="assets/img/craft-master.jpg" alt="Алёна Красных" /></div>
+            <span class="pd__tag" style="display:block;font-size:12px;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;">Основатель · Крой и&nbsp;эскизы</span>
+            <h3 class="cstep__title" style="margin-bottom:8px;">АЛЁНА КРАСНЫХ</h3>
+            <p class="cstep__text">Отвечает за&nbsp;архитектуру силуэтов, отбор тканей и&nbsp;личные примерки в&nbsp;мастерской</p>
+          </article>
+          <article>
+            <div class="team__img"><img src="assets/img/prod-pole.jpg" alt="Варвара Соколова" /></div>
+            <span class="pd__tag" style="display:block;font-size:12px;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;">Ведущий мастер вышивки</span>
+            <h3 class="cstep__title" style="margin-bottom:8px;">ВАРВАРА СОКОЛОВА</h3>
+            <p class="cstep__text">Собирает северные орнаменты XIX&nbsp;века, владеет счётной гладью и&nbsp;росписью</p>
+          </article>
+          <article>
+            <div class="team__img"><img src="assets/img/prod-bely-svet.jpg" alt="Дарья Мельникова" /></div>
+            <span class="pd__tag" style="display:block;font-size:12px;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;">Мастер кокошников</span>
+            <h3 class="cstep__title" style="margin-bottom:8px;">ДАРЬЯ МЕЛЬНИКОВА</h3>
+            <p class="cstep__text">Создаёт невесомые каркасы и&nbsp;вручную расшивает их&nbsp;натуральным речным жемчугом</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div>
+          <span class="footer__lbl">КАТЕГОРИИ</span>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Верхняя одежда</a></li>
+            <li><a href="catalog.html">Платья и&nbsp;сарафаны</a></li>
+            <li><a href="catalog.html">Рубахи и&nbsp;корсеты</a></li>
+            <li><a href="catalog.html">Кокошники и&nbsp;аксессуары</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">МАСТЕРСКАЯ</span>
+          <ul class="footer__list">
+            <li>Москва, Хлебозавод №9, стр.&nbsp;16</li>
+            <li>Примерки по&nbsp;записи: вт–вс, 12:00–20:00</li>
+            <li>Доставка СДЭК и&nbsp;по&nbsp;всему миру</li>
+            <li>Возврат готовых вещей — 14&nbsp;дней</li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">СВЯЗЬ</span>
+          <ul class="footer__list">
+            <li><a href="mailto:hello@krasna-atelier.ru">hello@krasna-atelier.ru</a></li>
+            <li><a href="contacts.html">Telegram: @krasna_atelier</a></li>
+            <li><a href="contacts.html">Instagram: @krasna.code</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__wordmark-mask"><div class="footer__wordmark">КРАСНА</div></div>
+      <div class="footer__bottom">
+        <span>© 2026 КРАСНА · Мастерская современной русской одежды</span>
+        <a href="https://vertinskaya.pro/" target="_blank" rel="noopener noreferrer" class="footer__credit">Разработка сайта — vertinskaya.pro</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="drawer drawer--cart" id="cartDrawer" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title">КОРЗИНА</h2>
+      <button type="button" class="drawer__close drawer__close--inline" id="closeCartBtn" aria-label="Закрыть"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="cart__body" id="cartItems"></div>
+    <div class="cart__footer" id="cartFooter">
+      <div class="cart__summary"><span>Итого</span><strong id="cartTotal">0&nbsp;₽</strong></div>
+      <form class="cart__checkout" id="cartCheckoutForm">
+        <input type="text" id="cartContact" placeholder="Ваш Telegram или телефон" required />
+        <button type="submit" class="btn btn--crimson btn--full">Оформить заказ</button>
+      </form>
+      <div class="form-feedback" id="cartFeedback"></div>
+    </div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <script src="shared.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => window.KRASNA.initCommonUI());</script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакты и мастерская — КРАСНА</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=Triodion&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header header--obsidian">
+    <div class="header__inner">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="24" height="24" fill="none"><path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="currentColor" stroke-width="2.2"/><path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/></svg>
+        <span class="brand__name">КРАСНА</span>
+      </a>
+      <nav class="nav">
+        <a href="lookbook.html" class="nav__link">Лукбук</a>
+        <a href="catalog.html" class="nav__link">Витрина</a>
+        <a href="bespoke.html" class="nav__link">По&nbsp;меркам</a>
+        <a href="about.html" class="nav__link">О&nbsp;бренде</a>
+        <a href="contacts.html" class="nav__link is-active">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="cart-btn" id="openCartBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-btn__text">Корзина</span>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="catalog.html" class="mobile-menu__link">Витрина</a>
+      <a href="lookbook.html" class="mobile-menu__link">Лукбук</a>
+      <a href="bespoke.html" class="mobile-menu__link">Пошив по&nbsp;меркам</a>
+      <a href="about.html" class="mobile-menu__link">О&nbsp;бренде</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="in-hero">
+      <div class="in-hero__bg"><img src="assets/img/craft-03.jpg" alt="Мастерская КРАСНА" /></div>
+      <div class="in-hero__scrim"></div>
+      <div class="container in-hero__in">
+        <div>
+          <div class="in-crumbs"><a href="index.html">Главная</a> / Контакты</div>
+          <h1 class="in-hero__title">КОНТАКТЫ И<br/><span class="h2--crimson">МАСТЕРСКАЯ</span></h1>
+        </div>
+        <p class="in-hero__lead">Приходите на&nbsp;примерку, потрогать плотный лён и&nbsp;выпить чаю с&nbsp;облепихой. Работаем по&nbsp;предварительной записи, чтобы уделить время только вам</p>
+      </div>
+    </section>
+
+    <section class="in-sec">
+      <div class="container">
+        <div class="ci__grid">
+          <div class="ci__col"><small>Адрес мастерской</small><h2>ХЛЕБОЗАВОД №9</h2><p>Москва, Новодмитровская ул., д.&nbsp;1, стр.&nbsp;16, 2&nbsp;этаж. 5&nbsp;минут пешком от&nbsp;м.&nbsp;Дмитровская</p></div>
+          <div class="ci__col"><small>Связь и&nbsp;запись</small><h2>+7 916 480-25-19</h2><p>Telegram: @krasna_atelier · hello@krasna-atelier.ru · Отвечаем ежедневно 11:00–21:00</p></div>
+          <div class="ci__col"><small>График примерок</small><h2>ВТ–ВС · 12–20</h2><p>Понедельник — тихий день вышивки без посетителей. На&nbsp;примерку запишитесь за&nbsp;пару часов</p></div>
+        </div>
+
+        <div class="loc-panel">
+          <div class="loc-panel__map"><div class="loc-pin">КРАСНА · ХЛЕБОЗАВОД №9, СТР.&nbsp;16</div></div>
+          <div class="loc-panel__info">
+            <div>
+              <span style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:12px;">Как нас найти</span>
+              <h2 class="h2 h2--white" style="font-size:38px;margin-bottom:14px;">ВХОД СО&nbsp;ДВОРА БОЙЛЕРНОЙ</h2>
+              <p style="margin:0;font-size:15px;line-height:1.5;color:rgba(255,255,255,0.78);">Зайдите через главную арку Хлебозавода со&nbsp;стороны Новодмитровской улицы, поверните направо к&nbsp;красному кирпичному корпусу стр.&nbsp;16. Поднимитесь на&nbsp;2&nbsp;этаж — дверь с&nbsp;алым ромбом.</p>
+            </div>
+            <div><a href="#contactSection" class="btn btn--crimson">Записаться на&nbsp;примерку →</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tactile Crimson Delivery + Obsidian Contact Form (Signature Block 6 Style) -->
+    <section class="atelier" id="contactSection">
+      <div class="atelier__bg"><img src="assets/img/macro-embroidery.jpg" alt="" /></div>
+      <div class="atelier__overlay"></div>
+      <div class="container atelier__grid">
+        <div>
+          <h2 class="h2 h2--white" style="margin-bottom:28px;">ДОСТАВКА И&nbsp;ВОЗВРАТ</h2>
+          <div style="border-top:1px solid rgba(255,255,255,0.24);">
+            <div style="padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.24);">
+              <strong style="display:block;font-size:16px;margin-bottom:6px;">Курьер по&nbsp;Москве — в&nbsp;день заказа</strong>
+              <p style="margin:0;font-size:14px;line-height:1.48;color:rgba(255,255,255,0.82);">Можно заказать примерку двух размеров — курьер подождёт 20&nbsp;минут. Бесплатно при заказе от&nbsp;20&nbsp;000&nbsp;₽</p>
+            </div>
+            <div style="padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.24);">
+              <strong style="display:block;font-size:16px;margin-bottom:6px;">СДЭК по&nbsp;России и&nbsp;доставка по&nbsp;миру</strong>
+              <p style="margin:0;font-size:14px;line-height:1.48;color:rgba(255,255,255,0.82);">По&nbsp;России — 2–5&nbsp;дней, за&nbsp;границу отправляем EMS за&nbsp;7–16&nbsp;дней в&nbsp;хлопковом мешке</p>
+            </div>
+            <div style="padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.24);">
+              <strong style="display:block;font-size:16px;margin-bottom:6px;">Возврат готовых вещей — 14&nbsp;дней</strong>
+              <p style="margin:0;font-size:14px;line-height:1.48;color:rgba(255,255,255,0.82);">А&nbsp;для вещей, сшитых по&nbsp;индивидуальным меркам, делаем бесплатную подгонку</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="atelier__card">
+          <div class="atelier__card-head">
+            <span>Написать в&nbsp;мастерскую</span>
+            <span class="atelier__card-brand">
+              <svg viewBox="0 0 32 32" width="16" height="16" fill="none"><path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="#FFFFFF" stroke-width="2.4"/><path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/></svg>
+              <strong>КРАСНА</strong>
+            </span>
+          </div>
+          <form id="contactsPageForm" novalidate>
+            <div class="atelier__fields">
+              <div class="field-dark"><label for="cfName">Ваше имя</label><input type="text" id="cfName" placeholder="Анна" required /></div>
+              <div class="field-dark"><label for="cfContact">Telegram, телефон или почта</label><input type="text" id="cfContact" placeholder="@username" required /></div>
+              <div class="field-dark"><label for="cfMsg">Сообщение</label><input type="text" id="cfMsg" placeholder="Хочу записаться на примерку в субботу в 15:00" /></div>
+            </div>
+            <button type="submit" class="btn btn--crimson btn--full">Отправить сообщение →</button>
+            <div class="form-feedback" id="cfFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div>
+          <span class="footer__lbl">КАТЕГОРИИ</span>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Верхняя одежда</a></li>
+            <li><a href="catalog.html">Платья и&nbsp;сарафаны</a></li>
+            <li><a href="catalog.html">Рубахи и&nbsp;корсеты</a></li>
+            <li><a href="catalog.html">Кокошники и&nbsp;аксессуары</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">МАСТЕРСКАЯ</span>
+          <ul class="footer__list">
+            <li>Москва, Хлебозавод №9, стр.&nbsp;16</li>
+            <li>Примерки по&nbsp;записи: вт–вс, 12:00–20:00</li>
+            <li>Доставка СДЭК и&nbsp;по&nbsp;всему миру</li>
+            <li>Возврат готовых вещей — 14&nbsp;дней</li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">СВЯЗЬ</span>
+          <ul class="footer__list">
+            <li><a href="mailto:hello@krasna-atelier.ru">hello@krasna-atelier.ru</a></li>
+            <li><a href="contacts.html">Telegram: @krasna_atelier</a></li>
+            <li><a href="contacts.html">Instagram: @krasna.code</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__wordmark-mask"><div class="footer__wordmark">КРАСНА</div></div>
+      <div class="footer__bottom">
+        <span>© 2026 КРАСНА · Мастерская современной русской одежды</span>
+        <a href="https://vertinskaya.pro/" target="_blank" rel="noopener noreferrer" class="footer__credit">Разработка сайта — vertinskaya.pro</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="drawer drawer--cart" id="cartDrawer" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title">КОРЗИНА</h2>
+      <button type="button" class="drawer__close drawer__close--inline" id="closeCartBtn" aria-label="Закрыть"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="cart__body" id="cartItems"></div>
+    <div class="cart__footer" id="cartFooter">
+      <div class="cart__summary"><span>Итого</span><strong id="cartTotal">0&nbsp;₽</strong></div>
+      <form class="cart__checkout" id="cartCheckoutForm">
+        <input type="text" id="cartContact" placeholder="Ваш Telegram или телефон" required />
+        <button type="submit" class="btn btn--crimson btn--full">Оформить заказ</button>
+      </form>
+      <div class="form-feedback" id="cartFeedback"></div>
+    </div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <script src="shared.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      window.KRASNA.initCommonUI();
+      document.getElementById('contactsPageForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('cfName').value.trim();
+        const contact = document.getElementById('cfContact').value.trim();
+        const fb = document.getElementById('cfFeedback');
+        if (!name || !contact) { fb.className = 'form-feedback is-err'; fb.textContent = 'Заполните имя и контакт для ответа'; return; }
+        fb.className = 'form-feedback is-ok';
+        fb.textContent = `${name}, сообщение получено! Ответим вам на ${contact} в ближайшее время`;
+        e.target.reset();
+      });
+    });
+  </script>
+</body>
+</html>

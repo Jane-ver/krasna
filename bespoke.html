@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Пошив по меркам — КРАСНА</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=Triodion&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header header--obsidian">
+    <div class="header__inner">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="24" height="24" fill="none"><path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="currentColor" stroke-width="2.2"/><path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/></svg>
+        <span class="brand__name">КРАСНА</span>
+      </a>
+      <nav class="nav">
+        <a href="lookbook.html" class="nav__link">Лукбук</a>
+        <a href="catalog.html" class="nav__link">Витрина</a>
+        <a href="bespoke.html" class="nav__link is-active">По&nbsp;меркам</a>
+        <a href="about.html" class="nav__link">О&nbsp;бренде</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="cart-btn" id="openCartBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-btn__text">Корзина</span>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="catalog.html" class="mobile-menu__link">Витрина</a>
+      <a href="lookbook.html" class="mobile-menu__link">Лукбук</a>
+      <a href="bespoke.html" class="mobile-menu__link">Пошив по&nbsp;меркам</a>
+      <a href="about.html" class="mobile-menu__link">О&nbsp;бренде</a>
+      <a href="contacts.html" class="mobile-menu__link">Контакты</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="in-hero in-hero--crimson">
+      <div class="in-hero__bg"><img src="assets/img/macro-embroidery.jpg" alt="Вышивка КРАСНА" /></div>
+      <div class="in-hero__scrim"></div>
+      <div class="container in-hero__in">
+        <div>
+          <div class="in-crumbs"><a href="index.html">Главная</a> / Пошив по&nbsp;меркам</div>
+          <h1 class="in-hero__title">ПОШИВ ПО<br/>ВАШИМ МЕРКАМ</h1>
+        </div>
+        <p class="in-hero__lead">Повторим любую модель из&nbsp;витрины под ваш рост или соберём образ с&nbsp;нуля для съёмки, сцены и&nbsp;свадьбы. Без доплаты за&nbsp;индивидуальные лекала</p>
+      </div>
+    </section>
+
+    <div class="ornament-band" aria-hidden="true">
+      <div class="ornament-row ornament-row--left"></div>
+      <div class="ornament-ribbon">
+        <div class="ornament-ribbon__track">
+          <span>без доплаты за&nbsp;лекала</span><i></i><span>7–14&nbsp;дней пошив</span><i></i><span>снятие мерок по&nbsp;видео</span><i></i><span>ручная вышивка</span><i></i><span>доставка по&nbsp;миру</span><i></i>
+          <span>без доплаты за&nbsp;лекала</span><i></i><span>7–14&nbsp;дней пошив</span><i></i><span>снятие мерок по&nbsp;видео</span><i></i><span>ручная вышивка</span><i></i><span>доставка по&nbsp;миру</span><i></i>
+        </div>
+      </div>
+      <div class="ornament-row ornament-row--right"></div>
+    </div>
+
+    <section class="in-sec">
+      <div class="container">
+        <div class="head-row head-row--clean"><h2 class="h2">КАК ЭТО ПРОХОДИТ</h2></div>
+        <div class="craft__grid">
+          <article class="cstep is-stitched">
+            <div class="cstep__head"><span class="cstep__num">01</span><span class="cstep__time">День 1</span></div>
+            <div class="cstep__media"><img src="assets/img/craft-01.jpg" alt="Выбор ткани" /></div>
+            <h3 class="cstep__title">ТКАНЬ И&nbsp;ЭСКИЗ</h3>
+            <p class="cstep__text">Показываем вживую или на&nbsp;видео оттенки льна, бархата и&nbsp;шёлковых нитей</p>
+          </article>
+          <article class="cstep cstep--down is-stitched">
+            <div class="cstep__head"><span class="cstep__num">02</span><span class="cstep__time">10&nbsp;минут</span></div>
+            <div class="cstep__media"><img src="assets/img/craft-02.jpg" alt="Снятие мерок" /></div>
+            <h3 class="cstep__title">СНЯТИЕ МЕРОК</h3>
+            <p class="cstep__text">В&nbsp;мастерской на&nbsp;Хлебозаводе №9 или за&nbsp;10&nbsp;минут по&nbsp;видеозвонку с&nbsp;Алёной</p>
+          </article>
+          <article class="cstep is-stitched">
+            <div class="cstep__head"><span class="cstep__num">03</span><span class="cstep__time">До&nbsp;40&nbsp;ч</span></div>
+            <div class="cstep__media"><img src="assets/img/craft-03.jpg" alt="Ручная вышивка" /></div>
+            <h3 class="cstep__title">РУЧНАЯ ВЫШИВКА</h3>
+            <p class="cstep__text">Раскладываем орнамент под ваш рост и&nbsp;вышиваем вручную, присылаем фото процесса</p>
+          </article>
+          <article class="cstep cstep--down is-stitched">
+            <div class="cstep__head"><span class="cstep__num">04</span><span class="cstep__time">7–14&nbsp;дней</span></div>
+            <div class="cstep__media"><img src="assets/img/craft-04.jpg" alt="Доставка" /></div>
+            <h3 class="cstep__title">ПРИМЕРКА И&nbsp;ДОСТАВКА</h3>
+            <p class="cstep__text">Отправляем в&nbsp;хлопковом мешке с&nbsp;алой лентой по&nbsp;России и&nbsp;всему миру</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="in-sec in-sec--dark">
+      <div class="container">
+        <h2 class="h2 h2--white">СОБЕРИТЕ СОЧЕТАНИЕ</h2>
+        <div class="sw__grid">
+          <div>
+            <span style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:var(--crimson);">01 · Основная ткань</span>
+            <div class="sw__row" id="fabricSwatches">
+              <button type="button" class="sw-btn is-active" data-fabric="Сырой лён 320 г/м²"><div class="sw-btn__dot" style="background:#E6DCCB;"></div><strong>Сырой лён</strong><br/><small style="color:var(--muted-light);">320&nbsp;г/м²</small></button>
+              <button type="button" class="sw-btn" data-fabric="Алый умягчённый лён"><div class="sw-btn__dot" style="background:#CC1116;"></div><strong>Алый лён</strong><br/><small style="color:var(--muted-light);">260&nbsp;г/м²</small></button>
+              <button type="button" class="sw-btn" data-fabric="Чёрная костюмная шерсть"><div class="sw-btn__dot" style="background:#1A1818;border:1px solid #444;"></div><strong>Чёрная шерсть</strong><br/><small style="color:var(--muted-light);">Матовая</small></button>
+            </div>
+          </div>
+          <div>
+            <span style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:var(--crimson);">02 · Нить и&nbsp;акцент</span>
+            <div class="sw__row" id="threadSwatches">
+              <button type="button" class="sw-btn is-active" data-thread="Киноварь + речной жемчуг"><div class="sw-btn__dot" style="background:#CC1116;"></div><strong>Киноварь</strong><br/><small style="color:var(--muted-light);">Шёлк + жемчуг</small></button>
+              <button type="button" class="sw-btn" data-thread="Гранат + уголь"><div class="sw-btn__dot" style="background:#4A0E14;"></div><strong>Гранат</strong><br/><small style="color:var(--muted-light);">Тёмный крест</small></button>
+              <button type="button" class="sw-btn" data-thread="Молочный шёлк тон в тон"><div class="sw-btn__dot" style="background:#F7F3EB;"></div><strong>Белый шёлк</strong><br/><small style="color:var(--muted-light);">Тон в&nbsp;тон</small></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="in-sec">
+      <div class="container atelier__grid" style="align-items:start;">
+        <div class="atelier__card">
+          <div class="atelier__card-head">
+            <span>Заявка на&nbsp;индивидуальный пошив</span>
+            <span class="atelier__card-brand">
+              <svg viewBox="0 0 32 32" width="16" height="16" fill="none"><path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="#FFFFFF" stroke-width="2.4"/><path d="M16 9L23 16L16 23L9 16L16 9Z" fill="#CC1116"/></svg>
+              <strong>КРАСНА</strong>
+            </span>
+          </div>
+          <form id="bespokePageForm" novalidate>
+            <div class="atelier__fields">
+              <div class="field-dark"><label for="bpName">Ваше имя</label><input type="text" id="bpName" placeholder="Елена" required /></div>
+              <div class="field-dark"><label for="bpContact">Telegram или телефон</label><input type="text" id="bpContact" placeholder="@username или +7 999 000-00-00" required /></div>
+              <div class="field-dark"><label for="bpCombo">Выбранное сочетание</label><input type="text" id="bpCombo" value="Сырой лён 320 г/м² · Киноварь + речной жемчуг" readonly /></div>
+              <div class="field-dark"><label for="bpNote">Рост, модель и&nbsp;пожелания</label><input type="text" id="bpNote" placeholder="Например: бомбер Пересвет на рост 172" /></div>
+            </div>
+            <button type="submit" class="btn btn--crimson btn--full">Отправить заявку мастеру →</button>
+            <div class="form-feedback" id="bpFeedback"></div>
+          </form>
+        </div>
+
+        <div>
+          <h2 class="h2" style="margin-bottom:28px;">ЧАСТЫЕ ВОПРОСЫ</h2>
+          <div class="acc">
+            <div class="acc__item is-open">
+              <button type="button" class="acc__trigger" aria-expanded="true"><span>Сколько стоит пошив по&nbsp;меркам?</span><span class="acc__icon">+</span></button>
+              <div class="acc__body">Если повторяем модель из&nbsp;витрины на&nbsp;ваш рост — цена точно такая&nbsp;же, без доплаты за&nbsp;индивидуальные лекала.</div>
+            </div>
+            <div class="acc__item">
+              <button type="button" class="acc__trigger" aria-expanded="false"><span>Что если я&nbsp;живу в&nbsp;другом городе?</span><span class="acc__icon">+</span></button>
+              <div class="acc__body">Половина наших заказчиц живёт вне Москвы. Проводим 10-минутный видеозвонок и&nbsp;показываем, как приложить сантиметр.</div>
+            </div>
+            <div class="acc__item">
+              <button type="button" class="acc__trigger" aria-expanded="false"><span>Шьёте&nbsp;ли вы&nbsp;сценические и&nbsp;свадебные образы?</span><span class="acc__icon">+</span></button>
+              <div class="acc__body">Да, делаем образы для музыкантов, клипов и&nbsp;современных свадеб в&nbsp;стиле а-ля рус. Лучше писать за&nbsp;3–4&nbsp;недели.</div>
+            </div>
+            <div class="acc__item">
+              <button type="button" class="acc__trigger" aria-expanded="false"><span>Как проходит оплата?</span><span class="acc__icon">+</span></button>
+              <div class="acc__body">50% предоплата после согласования ткани и&nbsp;эскиза, оставшиеся 50% — когда вещь готова и&nbsp;вы&nbsp;увидели финальные фото.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div>
+          <span class="footer__lbl">КАТЕГОРИИ</span>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Верхняя одежда</a></li>
+            <li><a href="catalog.html">Платья и&nbsp;сарафаны</a></li>
+            <li><a href="catalog.html">Рубахи и&nbsp;корсеты</a></li>
+            <li><a href="catalog.html">Кокошники и&nbsp;аксессуары</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">МАСТЕРСКАЯ</span>
+          <ul class="footer__list">
+            <li>Москва, Хлебозавод №9, стр.&nbsp;16</li>
+            <li>Примерки по&nbsp;записи: вт–вс, 12:00–20:00</li>
+            <li>Доставка СДЭК и&nbsp;по&nbsp;всему миру</li>
+            <li>Возврат готовых вещей — 14&nbsp;дней</li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer__lbl">СВЯЗЬ</span>
+          <ul class="footer__list">
+            <li><a href="mailto:hello@krasna-atelier.ru">hello@krasna-atelier.ru</a></li>
+            <li><a href="contacts.html">Telegram: @krasna_atelier</a></li>
+            <li><a href="contacts.html">Instagram: @krasna.code</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__wordmark-mask"><div class="footer__wordmark">КРАСНА</div></div>
+      <div class="footer__bottom">
+        <span>© 2026 КРАСНА · Мастерская современной русской одежды</span>
+        <a href="https://vertinskaya.pro/" target="_blank" rel="noopener noreferrer" class="footer__credit">Разработка сайта — vertinskaya.pro</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="drawer drawer--cart" id="cartDrawer" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title">КОРЗИНА</h2>
+      <button type="button" class="drawer__close drawer__close--inline" id="closeCartBtn" aria-label="Закрыть"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="cart__body" id="cartItems"></div>
+    <div class="cart__footer" id="cartFooter">
+      <div class="cart__summary"><span>Итого</span><strong id="cartTotal">0&nbsp;₽</strong></div>
+      <form class="cart__checkout" id="cartCheckoutForm">
+        <input type="text" id="cartContact" placeholder="Ваш Telegram или телефон" required />
+        <button type="submit" class="btn btn--crimson btn--full">Оформить заказ</button>
+      </form>
+      <div class="form-feedback" id="cartFeedback"></div>
+    </div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <script src="shared.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      window.KRASNA.initCommonUI();
+      let fabric = 'Сырой лён 320 г/м²', thread = 'Киноварь + речной жемчуг';
+      const combo = document.getElementById('bpCombo');
+
+      document.querySelectorAll('#fabricSwatches .sw-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          fabric = btn.dataset.fabric;
+          document.querySelectorAll('#fabricSwatches .sw-btn').forEach((b) => b.classList.toggle('is-active', b === btn));
+          combo.value = `${fabric} · ${thread}`;
+        });
+      });
+      document.querySelectorAll('#threadSwatches .sw-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          thread = btn.dataset.thread;
+          document.querySelectorAll('#threadSwatches .sw-btn').forEach((b) => b.classList.toggle('is-active', b === btn));
+          combo.value = `${fabric} · ${thread}`;
+        });
+      });
+      document.getElementById('bespokePageForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('bpName').value.trim();
+        const contact = document.getElementById('bpContact').value.trim();
+        const fb = document.getElementById('bpFeedback');
+        if (!name || !contact) { fb.className = 'form-feedback is-err'; fb.textContent = 'Укажите имя и контакт для связи'; return; }
+        fb.className = 'form-feedback is-ok';
+        fb.textContent = `${name}, заявка принята! Напишем вам на ${contact} в течение дня`;
+        e.target.reset();
+        combo.value = `${fabric} · ${thread}`;
+      });
+    });
+  </script>
+</body>
+</html>
