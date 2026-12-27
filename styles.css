@@ -1931,6 +1931,59 @@ button { cursor: pointer; background: none; border: none; padding: 0; }
 .hero--inner .hero__img {
   object-position: right center;
 }
+.hero--inner .hero__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.74);
+}
+.hero--inner .hero__meta a:hover {
+  color: var(--white);
+}
+.hero--inner .hero__wordmark-wrap {
+  margin-top: auto;
+  padding-top: 28px;
+}
+.hero--inner .hero__wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(72px, 11.5vw, 174px);
+  font-weight: 400;
+  line-height: 0.86;
+  color: var(--crimson);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+.hero--inner .hero__bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 470px);
+  align-items: end;
+  gap: 36px;
+  margin-bottom: auto;
+  padding-bottom: 24px;
+}
+.hero--inner .hero__h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.4vw, 62px);
+  font-weight: 400;
+  line-height: 0.98;
+  text-transform: uppercase;
+  color: var(--white);
+}
+.hero--inner .hero__h1 .line-mask {
+  display: block;
+}
+.hero--inner .hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 .hero--crimson {
   background: var(--crimson);
 }
@@ -1938,21 +1991,21 @@ button { cursor: pointer; background: none; border: none; padding: 0; }
   background: linear-gradient(90deg, rgba(204, 17, 22, 0.92) 0%, rgba(204, 17, 22, 0.52) 38%, rgba(204, 17, 22, 0.04) 64%, rgba(204, 17, 22, 0) 100%);
 }
 .hero--crimson .hero__meta {
-  color: rgba(255, 255, 255, 0.85);
-  border-bottom-color: rgba(255, 255, 255, 0.28);
+  color: rgba(255, 255, 255, 0.88);
+  border-top-color: rgba(255, 255, 255, 0.3);
 }
 .hero--crimson .hero__wordmark {
   color: var(--white);
-  font-size: clamp(82px, 10.2vw, 146px);
+  font-size: clamp(78px, 10vw, 144px);
 }
 .hero--crimson .hero__h1 {
   color: var(--ink);
-  margin-top: 8px;
+  margin-top: 6px;
 }
 .hero--crimson .hero__bottom {
   grid-template-columns: minmax(0, 520px);
   align-items: start;
-  gap: 24px;
+  gap: 22px;
 }
 .hero--crimson .hero__side {
   max-width: 480px;
