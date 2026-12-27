@@ -207,6 +207,8 @@
       const mainImg = document.getElementById('pdpMainImg');
       mainImg.src = gallery[0];
       mainImg.alt = p.title;
+      const macroBg = document.querySelector('.in-hero__bg img');
+      if (macroBg && gallery[2]) macroBg.src = gallery[2];
 
       const thumbsEl = document.getElementById('pdpThumbs');
       thumbsEl.innerHTML = gallery.map((src, i) => `<button type="button" class="pdp__thumb ${i === 0 ? 'is-active' : ''}" data-src="${src}"><img src="${src}" alt="" /></button>`).join('');
