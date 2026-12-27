@@ -1483,7 +1483,12 @@ button { cursor: pointer; background: none; border: none; padding: 0; }
 .drawer__close:hover { background: var(--crimson); color: var(--white); }
 .drawer__close--inline { position: static; }
 
-.pd__scroll { overflow-y: auto; height: 100%; }
+.pd__scroll {
+  overflow-y: auto;
+  height: 100%;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
 .pd__media { aspect-ratio: 4 / 4.2; background: var(--ash); overflow: hidden; }
 .pd__media img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
 .pd__body { padding: 26px 28px 34px; }

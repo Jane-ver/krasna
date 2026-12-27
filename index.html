@@ -548,14 +548,14 @@
        SLIDE-OVER PRODUCT QUICK-VIEW DRAWER
   ============================================================= -->
   <div class="drawer-backdrop" id="productBackdrop" aria-hidden="true"></div>
-  <aside class="drawer drawer--product" id="productDrawer" role="dialog" aria-modal="true" aria-labelledby="pdTitle" aria-hidden="true">
+  <aside class="drawer drawer--product" id="productDrawer" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="pdTitle" aria-hidden="true">
     <button type="button" class="drawer__close" id="closeProductBtn" aria-label="Закрыть карточку товара">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <path d="M18 6L6 18M6 6l12 12"/>
       </svg>
     </button>
 
-    <div class="pd__scroll">
+    <div class="pd__scroll" data-lenis-prevent>
       <div class="pd__media">
         <img src="" alt="" id="pdImg" />
       </div>
@@ -596,7 +596,7 @@
        SLIDE-OVER WORKING CART DRAWER
   ============================================================= -->
   <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
-  <aside class="drawer drawer--cart" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <aside class="drawer drawer--cart" id="cartDrawer" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
     <div class="cart__header">
       <h2 class="cart__title" id="cartTitle">КОРЗИНА</h2>
       <button type="button" class="drawer__close drawer__close--inline" id="closeCartBtn" aria-label="Закрыть корзину">
@@ -606,7 +606,7 @@
       </button>
     </div>
 
-    <div class="cart__body" id="cartItems"></div>
+    <div class="cart__body" id="cartItems" data-lenis-prevent></div>
 
     <div class="cart__footer" id="cartFooter">
       <div class="cart__summary">

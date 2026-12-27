@@ -900,6 +900,9 @@ function openProductDrawer(id) {
     });
   });
 
+  const pdScroll = productDrawer.querySelector('.pd__scroll');
+  if (pdScroll) pdScroll.scrollTop = 0;
+
   productBackdrop.classList.add('is-open');
   productDrawer.classList.add('is-open');
   productDrawer.setAttribute('aria-hidden', 'false');
