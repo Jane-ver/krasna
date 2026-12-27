@@ -1924,3 +1924,126 @@ button { cursor: pointer; background: none; border: none; padding: 0; }
   }
   .in-hero__lead { justify-self: start; }
 }
+
+/* ==========================================================================
+   REDESIGNED FULL-BLEED INNER HEROES & CURTAIN REVEAL MANIFESTOS
+========================================================================== */
+.hero--inner .hero__img {
+  object-position: right center;
+}
+.hero--crimson {
+  background: var(--crimson);
+}
+.hero--crimson .hero__scrim {
+  background: linear-gradient(90deg, rgba(204, 17, 22, 0.92) 0%, rgba(204, 17, 22, 0.52) 38%, rgba(204, 17, 22, 0.04) 64%, rgba(204, 17, 22, 0) 100%);
+}
+.hero--crimson .hero__meta {
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom-color: rgba(255, 255, 255, 0.28);
+}
+.hero--crimson .hero__wordmark {
+  color: var(--white);
+  font-size: clamp(82px, 10.2vw, 146px);
+}
+.hero--crimson .hero__h1 {
+  color: var(--ink);
+  margin-top: 8px;
+}
+.hero--crimson .hero__bottom {
+  grid-template-columns: minmax(0, 520px);
+  align-items: start;
+  gap: 24px;
+}
+.hero--crimson .hero__side {
+  max-width: 480px;
+}
+.hero--crimson .hero__lead {
+  color: rgba(255, 255, 255, 0.92);
+}
+.hero--crimson .btn--ghost {
+  border-color: rgba(255, 255, 255, 0.65);
+  color: var(--white);
+}
+.hero--crimson .btn--ghost:hover {
+  background: var(--white);
+  color: var(--ink);
+}
+.hero--crimson .hero__scroll {
+  color: rgba(255, 255, 255, 0.85);
+}
+.hero--crimson .hero__scroll-line {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+/* Full-bleed Crimson Manifesto with text on the left (Lookbook Block 3) */
+.manifest--left .manifest__inner {
+  justify-content: flex-start;
+}
+.manifest--left .manifest__content {
+  width: min(560px, 100%);
+}
+.manifest--left .spread__list {
+  margin-top: 28px;
+  border-top-color: rgba(255, 255, 255, 0.28);
+}
+.manifest--left .spread__row {
+  border-bottom-color: rgba(255, 255, 255, 0.28);
+  color: var(--white);
+}
+.manifest--left .spread__row b {
+  color: var(--white);
+}
+
+/* Split-Curtain Animation for inner-page crimson blocks (About Block 2 & Lookbook Block 3) */
+.manifest--curtain .manifest__img {
+  transform: scale(1.16);
+  transition: transform 1.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.manifest--curtain .manifest__curtain--left {
+  transform: translateX(0%);
+  transition: transform 1.15s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.manifest--curtain .manifest__curtain--right {
+  transform: translateX(0%);
+  transition: transform 1.15s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.manifest--curtain .manifest__seam {
+  opacity: 0.95;
+  transform: scaleY(1);
+  transition: transform 0.6s ease, opacity 0.45s ease 0.35s;
+}
+.manifest--curtain .manifest__title,
+.manifest--curtain .manifest__text,
+.manifest--curtain .spread__list {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.85s ease 0.42s, transform 0.95s cubic-bezier(0.16, 1, 0.3, 1) 0.42s;
+}
+.manifest--curtain .manifest__inset-wrap {
+  opacity: 0;
+  transform: perspective(900px) rotateY(-18deg) translateY(34px) scale(0.92);
+  transition: opacity 0.85s ease 0.56s, transform 1.05s cubic-bezier(0.16, 1, 0.3, 1) 0.56s;
+}
+.manifest--curtain.is-revealed .manifest__img {
+  transform: scale(1);
+}
+.manifest--curtain.is-revealed .manifest__curtain--left {
+  transform: translateX(-101%);
+}
+.manifest--curtain.is-revealed .manifest__curtain--right {
+  transform: translateX(101%);
+}
+.manifest--curtain.is-revealed .manifest__seam {
+  opacity: 0;
+  transform: scaleY(0);
+}
+.manifest--curtain.is-revealed .manifest__title,
+.manifest--curtain.is-revealed .manifest__text,
+.manifest--curtain.is-revealed .spread__list {
+  opacity: 1;
+  transform: translateY(0);
+}
+.manifest--curtain.is-revealed .manifest__inset-wrap {
+  opacity: 1;
+  transform: perspective(900px) rotateY(0deg) translateY(0) scale(1);
+}

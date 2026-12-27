@@ -47,16 +47,44 @@
   </div>
 
   <main>
-    <section class="in-hero">
-      <div class="in-hero__bg"><img src="assets/img/hero-main.jpg" alt="О бренде КРАСНА" /></div>
-      <div class="in-hero__scrim"></div>
-      <div class="container in-hero__in">
-        <div>
-          <div class="in-crumbs"><a href="index.html">Главная</a> / О&nbsp;бренде</div>
-          <div style="font-family:var(--font-display);font-size:clamp(68px,10vw,136px);line-height:0.84;color:var(--crimson);margin-bottom:12px;">КРАСНА</div>
-          <h1 class="h2 h2--white">БЕЗ СУВЕНИРНОЙ ПЫЛИ</h1>
+    <!-- Full-Bleed Obsidian Hero (Homepage Block 1 Style) -->
+    <section class="hero hero--inner">
+      <div class="hero__media">
+        <img src="assets/img/hero-about.jpg" alt="О бренде КРАСНА" class="hero__img" />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__meta">
+          <span><a href="index.html">Главная</a> / О&nbsp;бренде</span>
+          <span>Мастерская в&nbsp;Москве</span>
         </div>
-        <p class="in-hero__lead">В&nbsp;старом русском языке «красная» значит и&nbsp;алая, и&nbsp;красивая. Мы&nbsp;создаём одежду с&nbsp;настоящей ручной вышивкой для тех, кто любит корни, но&nbsp;живёт в&nbsp;сегодняшнем дне</p>
+
+        <div class="hero__wordmark-wrap">
+          <div class="hero__wordmark">КРАСНА</div>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__headline">
+            <h1 class="hero__h1">
+              <span class="line-mask"><span class="line-inner">БЕЗ СУВЕНИРНОЙ</span></span>
+              <span class="line-mask"><span class="line-inner">ПЫЛИ</span></span>
+            </h1>
+          </div>
+
+          <div class="hero__side">
+            <p class="hero__lead">В&nbsp;старом русском языке «красная» значит и&nbsp;алая, и&nbsp;красивая. Мы&nbsp;создаём одежду с&nbsp;настоящей ручной вышивкой для тех, кто любит корни, но&nbsp;живёт в&nbsp;сегодняшнем дне</p>
+            <div class="hero__actions">
+              <a href="catalog.html" class="btn btn--crimson"><span>Смотреть витрину</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a href="bespoke.html" class="btn btn--ghost"><span>Пошив по&nbsp;меркам</span></a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#aboutManifest" class="hero__scroll">
+          <span>Листай</span>
+          <span class="hero__scroll-line"></span>
+        </a>
       </div>
     </section>
 
@@ -71,16 +99,19 @@
       <div class="ornament-row ornament-row--right"></div>
     </div>
 
-    <!-- Signature Crimson Manifesto Panel -->
-    <section class="manifest">
+    <!-- Signature Crimson Manifesto Panel with Split-Curtain Reveal -->
+    <section class="manifest manifest--curtain" id="aboutManifest">
       <div class="manifest__frame">
-        <div class="manifest__bg"><img src="assets/img/block2-crimson.jpg" alt="Манифест КРАСНА" class="manifest__img" style="transform:none;" /></div>
+        <div class="manifest__bg"><img src="assets/img/about-b2-crimson.jpg" alt="Русский код в современном городе" class="manifest__img" /></div>
         <div class="manifest__glow"></div>
+        <div class="manifest__curtain manifest__curtain--left" aria-hidden="true"></div>
+        <div class="manifest__curtain manifest__curtain--right" aria-hidden="true"></div>
+        <div class="manifest__seam" aria-hidden="true"></div>
         <div class="container manifest__inner">
           <div class="manifest__content">
             <h2 class="manifest__title">РУССКИЙ КОД<br/>В&nbsp;СОВРЕМЕННОМ ГОРОДЕ</h2>
             <p class="manifest__text">Всё началось с&nbsp;одного льняного бомбера, вышитого по&nbsp;мотивам бабушкиного рушника. За&nbsp;неделю меня остановили на&nbsp;улице девять раз — так появилась мастерская КРАСНА</p>
-            <div class="manifest__inset-wrap"><img src="assets/img/craft-master.jpg" alt="Алёна Красных" /></div>
+            <div class="manifest__inset-wrap"><img src="assets/img/about-b2-inset.jpg" alt="Бархатная душегрея с ручной вышивкой" /></div>
           </div>
         </div>
       </div>

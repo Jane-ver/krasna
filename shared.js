@@ -492,6 +492,24 @@ window.KRASNA = (function () {
         frame.style.setProperty('--my', `${((e.clientY - r.top) / r.height) * 100}%`);
       });
     });
+
+    // Split-curtain reveal for inner-page crimson blocks (matching Homepage Block 2)
+    const curtainSections = document.querySelectorAll('.manifest--curtain');
+    if (curtainSections.length) {
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-revealed');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.22 });
+        curtainSections.forEach((sec) => io.observe(sec));
+      } else {
+        curtainSections.forEach((sec) => sec.classList.add('is-revealed'));
+      }
+    }
   }
 
   return { CATEGORY_LABELS, PRODUCTS, fmtPrice, addToCart, updateCartUI, showToast, initCommonUI };

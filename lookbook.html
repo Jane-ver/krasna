@@ -47,15 +47,44 @@
   </div>
 
   <main>
-    <section class="in-hero">
-      <div class="in-hero__bg"><img src="assets/img/prod-nuar.jpg" alt="Лукбук КРАСНА" /></div>
-      <div class="in-hero__scrim"></div>
-      <div class="container in-hero__in">
-        <div>
-          <div class="in-crumbs"><a href="index.html">Главная</a> / Лукбук</div>
-          <h1 class="in-hero__title">ЛУКБУК<br/><span class="h2--crimson">ПО&nbsp;СВОИМ ПРАВИЛАМ</span></h1>
+    <!-- Full-Bleed Obsidian Hero (Homepage Block 1 Style) -->
+    <section class="hero hero--inner">
+      <div class="hero__media">
+        <img src="assets/img/hero-lookbook.jpg" alt="Лукбук КРАСНА — По своим правилам" class="hero__img" />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__meta">
+          <span><a href="index.html">Главная</a> / Лукбук</span>
+          <span>Сезон · Осень–Зима 2026</span>
         </div>
-        <p class="in-hero__lead">Четыре съёмки про то, как ручная вышивка, сырой лён и&nbsp;кокошники живут в&nbsp;современном городе, в&nbsp;поле и&nbsp;на&nbsp;ночных улицах</p>
+
+        <div class="hero__wordmark-wrap">
+          <div class="hero__wordmark">ЛУКБУК</div>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__headline">
+            <h1 class="hero__h1">
+              <span class="line-mask"><span class="line-inner">ПО&nbsp;СВОИМ</span></span>
+              <span class="line-mask"><span class="line-inner">ПРАВИЛАМ</span></span>
+            </h1>
+          </div>
+
+          <div class="hero__side">
+            <p class="hero__lead">Четыре съёмки про то, как ручная вышивка, сырой лён и&nbsp;кокошники живут в&nbsp;современном городе и&nbsp;на&nbsp;ночных улицах</p>
+            <div class="hero__actions">
+              <a href="catalog.html" class="btn btn--crimson"><span>Смотреть витрину</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a href="bespoke.html" class="btn btn--ghost"><span>Пошив по&nbsp;меркам</span></a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#shoot1" class="hero__scroll">
+          <span>Листай</span>
+          <span class="hero__scroll-line"></span>
+        </a>
       </div>
     </section>
 
@@ -70,7 +99,7 @@
       <div class="ornament-row ornament-row--right"></div>
     </div>
 
-    <section class="in-sec">
+    <section class="in-sec" id="shoot1">
       <div class="container spread__grid">
         <div class="spread__media">
           <div class="spread__main"><img src="assets/img/prod-peresvet.jpg" alt="Бомбер Пересвет" /></div>
@@ -89,21 +118,25 @@
       </div>
     </section>
 
-    <section class="in-sec in-sec--crimson">
-      <div class="container spread__grid spread__grid--rev">
-        <div>
-          <span style="display:block;margin-bottom:12px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.8;">Съёмка 02 · Манифест</span>
-          <h2 class="h2 h2--white">АЛЫЙ БЕЗ КОМПРОМИССОВ</h2>
-          <p style="margin:16px 0 0;font-size:16px;line-height:1.5;color:rgba(255,255,255,0.88);">Сарафан не&nbsp;обязан быть скромным. Мы&nbsp;добавили вышитую рубаху, грубые ботинки и&nbsp;жемчужный кокошник — образ, который невозможно не&nbsp;заметить.</p>
-          <div class="spread__list">
-            <a href="product.html?id=sarafan-zarya" class="spread__row"><span>Алый сарафан «Заря»</span><b>22&nbsp;400&nbsp;₽ →</b></a>
-            <a href="product.html?id=corset-zhar" class="spread__row"><span>Корсет «Жар-птица»</span><b>18&nbsp;900&nbsp;₽ →</b></a>
-            <a href="product.html?id=dushegreya-yar" class="spread__row"><span>Бархатная душегрея «Ярь»</span><b>28&nbsp;500&nbsp;₽ →</b></a>
+    <!-- Full-Bleed Crimson Manifesto (Homepage Block 2 Style) -->
+    <section class="manifest manifest--left manifest--curtain">
+      <div class="manifest__frame">
+        <div class="manifest__bg"><img src="assets/img/lookbook-b3-crimson.jpg" alt="Алый без компромиссов" class="manifest__img" /></div>
+        <div class="manifest__glow"></div>
+        <div class="manifest__curtain manifest__curtain--left" aria-hidden="true"></div>
+        <div class="manifest__curtain manifest__curtain--right" aria-hidden="true"></div>
+        <div class="manifest__seam" aria-hidden="true"></div>
+        <div class="container manifest__inner">
+          <div class="manifest__content">
+            <span style="display:block;margin-bottom:12px;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.82);">Съёмка 02 · Манифест</span>
+            <h2 class="manifest__title">АЛЫЙ БЕЗ<br/>КОМПРОМИССОВ</h2>
+            <p class="manifest__text">Бисерный ободок, плотный алый лён и&nbsp;вышитые манжеты на&nbsp;насыщенном алом фоне — образ, который невозможно не&nbsp;заметить</p>
+            <div class="spread__list">
+              <a href="product.html?id=sarafan-zarya" class="spread__row"><span>Алый сарафан «Заря»</span><b>22&nbsp;400&nbsp;₽ →</b></a>
+              <a href="product.html?id=corset-zhar" class="spread__row"><span>Корсет «Жар-птица»</span><b>18&nbsp;900&nbsp;₽ →</b></a>
+              <a href="product.html?id=dushegreya-yar" class="spread__row"><span>Бархатная душегрея «Ярь»</span><b>28&nbsp;500&nbsp;₽ →</b></a>
+            </div>
           </div>
-        </div>
-        <div class="spread__media spread__media--rev">
-          <div class="spread__main"><img src="assets/img/prod-zarya.jpg" alt="Алый сарафан Заря" /></div>
-          <div class="spread__inset"><img src="assets/img/block2-inset.jpg" alt="Портрет в вышитой рубахе" /></div>
         </div>
       </div>
     </section>
